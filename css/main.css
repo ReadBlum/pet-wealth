@@ -30,13 +30,13 @@
 
 .features-upper-title {
   margin-bottom: 4px;
-  color: grey;
+  color: #23384d;
   font-size: 14px;
 }
 
 .features-sub-title {
   margin-top: 10px;
-  color: grey;
+  color: #23384d;
   font-size: 14px;
 }
 
@@ -45,6 +45,7 @@
   margin-bottom: 10px;
   color: #23384d;
   width: 80%;
+  font-size: 55px;
 }
 
 .features {
@@ -264,7 +265,6 @@
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    align-self: flex-end;
     max-width: 100%;
     width: 700px;
   }
@@ -276,16 +276,15 @@
   .feature-2 {
     background-size: cover;
     background-repeat: no-repeat;
-    width: 700px;
+    width: 900px;
   }
 
   .feature-3 {
     background-size: cover;
     background-repeat: no-repeat;
-    align-self: flex-end;
     max-width: 100%;
     background-position: center;
-    width: 700px;
+    width: 1100px;
   }
 
   .booking-wrap {
