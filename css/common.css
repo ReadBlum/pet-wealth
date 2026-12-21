@@ -1,0 +1,246 @@
+/*
+@media (min-width: 640px) { ... } large width phones
+@media (min-width: 768px) { ... } tablets
+@media (min-width: 1024px) { ... }  desktop
+*/
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: f0f2f4;
+}
+
+a {
+  text-decoration: none;
+  font-style: normal;
+  color: inherit;
+}
+
+.container {
+  margin-left: 10px;
+  margin-right: 10px;
+}
+
+section {
+  padding-top: 10px;
+}
+
+/* header */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  align-items: center;
+
+  position: sticky;
+  top: 0px;
+  background-color: #fff;
+  z-index: 1000;
+  border-bottom-left-radius: 15px;
+  border-bottom-right-radius: 15px;
+
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-title {
+  font-weight: 600;
+  font-size: 20px;
+  color: #304b66;
+}
+
+.header-nav {
+  display: flex;
+  gap: 40px;
+  display: none;
+}
+
+.header-nav-button {
+  text-transform: uppercase;
+  font-weight: 600;
+  font-size: 14px;
+  color: #304b66;
+  transition: transform 100ms ease-in-out;
+}
+
+.header-nav-button:hover,
+.header-nav-button:focus {
+  transform: scale(1.1);
+}
+
+.header-address {
+  font-weight: 600;
+  color: #304b66;
+  display: none;
+}
+
+.header-burger-menu-button {
+  background: none;
+  border: none;
+}
+
+.header-burger-menu {
+  display: none;
+  pointer-events: none;
+}
+
+.header-burger-menu.is-open {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: rgba(128, 128, 128, 0.322);
+  z-index: 1000;
+  display: flex;
+  pointer-events: auto;
+}
+
+.header-burger-menu-window {
+  width: 90%;
+  height: 90%;
+  background-color: #fff;
+  display: flex;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: auto;
+  margin-bottom: auto;
+  border-radius: 15px;
+  position: relative;
+}
+
+.header-nav-burger {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  display: flex;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: auto;
+  margin-bottom: auto;
+  text-align: center;
+}
+
+.header-nav-button-burger {
+  text-transform: uppercase;
+  font-weight: 600;
+  font-size: 32px;
+  color: #304b66;
+
+  background-color: #f4f7f9;
+  padding: 5px 50px;
+  border-radius: 15px;
+}
+
+.header-nav-button-burger::after {
+  content: ' ➔';
+}
+
+.header-address-burger {
+  font-weight: 600;
+  color: #304b66;
+  font-size: 24px;
+}
+
+.burger-menu-close-button {
+  background: none;
+  border: none;
+  position: absolute;
+  top: 10px;
+  right: 5px;
+}
+
+.header-burger-menu-button,
+.burger-menu-close-button {
+  cursor: pointer;
+}
+
+.current-page {
+  color: #43a82f;
+}
+
+.booking {
+  color: #fff;
+  background-color: #304b66;
+  border-radius: 15px;
+  padding: 10px 20px;
+  font-weight: 600;
+}
+
+input {
+  outline: none;
+}
+textarea {
+  outline: none;
+}
+
+@media (min-width: 640px) {
+  .container {
+    margin-left: 15px;
+    margin-right: 15px;
+  }
+
+  section {
+    padding-top: 15px;
+  }
+}
+@media (min-width: 768px) {
+  .container {
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+
+  section {
+    padding-top: 20px;
+  }
+
+  .navbar {
+    display: flex;
+  }
+
+  .header-burger-menu-button {
+    display: none;
+  }
+
+  .logo-title {
+    display: none;
+  }
+
+  .header-nav {
+    display: flex;
+  }
+
+  .header-address {
+    display: none;
+  }
+}
+@media (min-width: 1024px) {
+  .container {
+    margin-left: 35px;
+    margin-right: 35px;
+  }
+
+  section {
+    padding-top: 35px;
+  }
+
+  .header-nav {
+    display: flex;
+  }
+
+  .header-address {
+    display: flex;
+  }
+
+  .header-burger-menu-button {
+    display: none;
+  }
+
+  .logo-title {
+    display: flex;
+  }
+}

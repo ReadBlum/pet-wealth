@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
+    />
+    <link rel="stylesheet" href="./css/link.css" />
+    <title>PetWealth</title>
+  </head>
+  <body>
+    <script src="./js/script.js" defer></script>
+    <header class="navbar">
+      <div class="logo container">
+        <a href="index.html"
+          ><img src="./images/logo.png" alt="logo" width="100" class="logo-img"
+        /></a>
+        <a href="index.html" class="logo-title">PetWealth</a>
+      </div>
+      <nav class="header-nav">
+        <a href="./index.html" class="header-nav-button current-page"
+          >Головна</a
+        >
+        <a href="./pages/services.html" class="header-nav-button">Послуги</a>
+        <a href="./pages/team.html" class="header-nav-button">Команда</a>
+        <a href="./pages/price.html" class="header-nav-button">Прайс</a>
+        <a href="./pages/about-us.html" class="header-nav-button">Про нас</a>
+        <a href="./pages/contacts.html" class="header-nav-button">Контакти</a>
+      </nav>
+      <address class="header-address">
+        <a href="tel:380914818902">+38 (091) 48-18-902</a>
+      </address>
+
+      <a href="#booking" class="booking container">Записатись</a>
+
+      <button class="header-burger-menu-button container" type="button">
+        <img src="./images/burger0.png" alt="burger0" width="50" />
+      </button>
+    </header>
+    <main>
+      <section id="hero">
+        <div class="hero-wrap">
+          <div class="hero container">
+            <h1 class="hero-title">Ветклініка для вашого улюбленця</h1>
+            <a href="./pages/services.html" class="hero-button">Наші послуги</a>
+          </div>
+        </div>
+      </section>
+      <section id="features">
+        <p class="features-upper-title container">Чому обирають нас</p>
+        <h2 class="features-title container">
+          Турбота про вашого улюбленця 24/7
+        </h2>
+        <p class="features-sub-title container">
+          Найкраща діагностика, екстрена допомога та спеціалізована стоматологія
+        </p>
+        <div class="features container">
+          <div class="feature-1">
+            <p class="feature-title">Хірургія та Діагностика вищого рівня</p>
+            <p class="feature-sub-title">
+              Eндоскопічна хірургія, діагностика на найбільш сучасному
+              обладнанні
+            </p>
+          </div>
+
+          <div class="feature-2">
+            <p class="feature-title-2">24/7</p>
+            <div class="feature-2-div">
+              <p class="feature-sub-title-2">Працюємо цілодобово!</p>
+              <p class="feature-sub-sub-title-2">
+                Готові надати невідкладну допомогу
+              </p>
+            </div>
+          </div>
+
+          <div class="feature-3">
+            <p class="feature-title-3">
+              Комплексні стоматологічні послуги для тварин
+            </p>
+          </div>
+        </div>
+      </section>
+      <section id="services">
+        <div class="services container">
+          <p class="services-upper-title">Наші послуги</p>
+          <h2 class="services-title">З турботою до кожного, щоразу</h2>
+        </div>
+      </section>
+      <section id="booking">
+        <div class="booking-wrap container">
+          <form class="booking-element">
+            <p class="booking-upper-title">Запис на прийом</p>
+            <p class="booking-title">Запишіться до нас вже сьогодні</p>
+
+            <div class="booking-column-1">
+              <select id="therapy" name="therapy" class="therapy-select">
+                <option
+                  value=""
+                  disabled
+                  selected
+                  class="booking-select-option"
+                >
+                  Терапія
+                </option>
+                <option value="dia" class="booking-select-option">
+                  Діагностика
+                </option>
+                <option value="sto" class="booking-select-option">
+                  Стоматологія
+                </option>
+                <option value="derma" class="booking-select-option">
+                  Дерматологія
+                </option>
+                <option value="sur" class="booking-select-option">
+                  Хірургія
+                </option>
+                <option value="ana" class="booking-select-option">
+                  Анестезіологія
+                </option>
+                <option value="prof" class="booking-select-option">
+                  Профілактика та регулярне ведення
+                </option>
+              </select>
+
+              <input
+                type="text"
+                placeholder="Ваше ім'я"
+                name="name"
+                class="booking-select-option"
+              />
+              <input
+                type="tel"
+                placeholder="+38 (ХХХ) ХХХ ХХХХ"
+                class="booking-select-option"
+                name="tel"
+              />
+            </div>
+
+            <div class="booking-column-2">
+              <select id="animal" name="animal" class="animal-select">
+                <option value="dog" selected class="booking-select-option">
+                  Собака
+                </option>
+                <option value="cat" class="booking-select-option">Кіт</option>
+                <option value="rod" class="booking-select-option">
+                  Гризун
+                </option>
+                <option value="rept" class="booking-select-option">
+                  Рептилія
+                </option>
+                <option value="bird" class="booking-select-option">Птах</option>
+              </select>
+              <input
+                type="text"
+                placeholder="Ім'я тварини"
+                name="pet_name"
+                class="booking-select-option"
+              />
+              <input
+                type="text"
+                placeholder="Вік тварини"
+                class="booking-select-option"
+                name="age"
+              />
+              <textarea
+                name="more-info"
+                id="more-info"
+                placeholder="Додаткова інформація про стан тварини"
+                class="booking-select-option"
+              ></textarea>
+              <input
+                type="text"
+                placeholder="Промо код"
+                name="promo"
+                class="booking-select-option"
+              />
+            </div>
+            <button type="submit" class="booking-button">
+              Відправити звернення
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer></footer>
+
+    <div class="header-burger-menu">
+      <div class="header-burger-menu-window">
+        <nav class="header-nav-burger">
+          <a href="./index.html" class="header-nav-button-burger">Головна</a>
+          <a href="./pages/services.html" class="header-nav-button-burger"
+            >Послуги</a
+          >
+          <a href="./pages/team.html" class="header-nav-button-burger"
+            >Команда</a
+          >
+          <a href="./pages/price.html" class="header-nav-button-burger"
+            >Прайс</a
+          >
+          <a href="./pages/about-us.html" class="header-nav-button-burger"
+            >Про нас</a
+          >
+          <a href="./pages/contacts.html" class="header-nav-button-burger"
+            >Контакти</a
+          >
+          <address class="header-address-burger">
+            <a href="tel:380914818902">+38 (091) 48-18-902</a>
+          </address>
+        </nav>
+
+        <button class="burger-menu-close-button" type="button">
+          <img src="./images/close.png" alt="close" width="30" height="30" />
+        </button>
+      </div>
+    </div>
+  </body>
+</html>
