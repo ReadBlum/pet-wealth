@@ -52,6 +52,7 @@ section {
   font-weight: 600;
   font-size: 20px;
   color: #304b66;
+  display: none;
 }
 
 .header-nav {
@@ -215,6 +216,10 @@ textarea {
   }
 
   .header-address {
+    display: none;
+  }
+
+  .booking {
     display: none;
   }
 }
