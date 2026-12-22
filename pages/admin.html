@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Onest:wght@100..900&family=Philosopher:ital,wght@0,400;0,700;1,400;1,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/link.css" />
+    <title>Адмін-панель блогу — PetWealth</title>
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container navbar-wrap">
+        <div class="logo">
+          <a href="../index.html">
+            <img
+              src="../images/icons/logo.png"
+              alt="logo"
+              width="230"
+              class="logo-img"
+            />
+          </a>
+        </div>
+        <nav class="header-nav">
+          <a href="../index.html" class="header-nav-button">На головну</a>
+          <a href="./blog.html" class="header-nav-button">Переглянути блог</a>
+        </nav>
+        <button id="logoutBtn" class="btn-secondary" style="display: none">
+          Вийти
+        </button>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- Екран входу -->
+      <div id="loginSection" class="admin-auth-wrap">
+        <div class="admin-login-card">
+          <h1 class="admin-login-title">Вхід в адмінку</h1>
+          <p class="admin-login-sub">
+            Введіть дані адміністратора для керування блогом PetWealth.
+          </p>
+          <div id="loginError" class="error-msg">
+            Невірний логін або пароль.
+          </div>
+          <form id="loginForm">
+            <div class="form-group">
+              <label class="form-label" for="loginInput">Логін</label>
+              <input
+                type="text"
+                id="loginInput"
+                class="form-input"
+                placeholder="Username"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="passInput">Пароль</label>
+              <input
+                type="password"
+                id="passInput"
+                class="form-input"
+                placeholder="Password"
+                required
+              />
+            </div>
+            <button type="submit" class="btn-primary" style="width: 100%">
+              Увійти
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Робоча зона адмінки -->
+      <div
+        id="adminDashboard"
+        style="display: none; padding-top: 40px; padding-bottom: 60px"
+      >
+        <div class="admin-header-bar">
+          <div>
+            <h1 class="blog-title" style="margin: 0">
+              Керування <span>блогом</span>
+            </h1>
+            <p class="blog-subtitle">
+              Публікуйте нові статті, редагуйте або видаляйте існуючі.
+            </p>
+          </div>
+          <div style="display: flex; gap: 12px">
+            <a
+              href="./blog.html"
+              class="btn-secondary"
+              style="text-decoration: none"
+              >Відкрити блог →</a
+            >
+          </div>
+        </div>
+
+        <div class="admin-grid">
+          <!-- Форма створення / редагування -->
+          <div class="admin-panel-card">
+            <h2
+              id="formTitle"
+              style="
+                font-family: 'Source Serif 4', serif;
+                margin-top: 0;
+                color: #004769;
+              "
+            >
+              Новий пост
+            </h2>
+            <form id="postForm">
+              <input type="hidden" id="editPostId" />
+              <div class="form-group">
+                <label class="form-label" for="postTitle"
+                  >Заголовок статті</label
+                >
+                <input
+                  type="text"
+                  id="postTitle"
+                  class="form-input"
+                  placeholder="Наприклад: Як доглядати за зубами собаки"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="postCategory">Категорія</label>
+                <select id="postCategory" class="form-select">
+                  <option value="Профілактика">Профілактика</option>
+                  <option value="Діагностика">Діагностика</option>
+                  <option value="Догляд">Догляд</option>
+                  <option value="Новини">Новини</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="postAuthor">Автор</label>
+                <input
+                  type="text"
+                  id="postAuthor"
+                  class="form-input"
+                  value="Команда PetWealth"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="postImage"
+                  >URL зображення (або шлях ../images/...)</label
+                >
+                <input
+                  type="text"
+                  id="postImage"
+                  class="form-input"
+                  placeholder="../images/hero.jpg"
+                />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="postExcerpt"
+                  >Короткий опис (для картки)</label
+                >
+                <textarea
+                  id="postExcerpt"
+                  class="form-textarea"
+                  style="min-height: 80px"
+                  placeholder="1-2 речення про що ця стаття..."
+                  required
+                ></textarea>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="postContent"
+                  >Повний текст статті</label
+                >
+                <textarea
+                  id="postContent"
+                  class="form-textarea"
+                  placeholder="Напишіть повний текст статті..."
+                  required
+                ></textarea>
+              </div>
+              <div style="display: flex; gap: 10px">
+                <button type="submit" class="btn-primary" id="saveBtn">
+                  Опублікувати
+                </button>
+                <button
+                  type="button"
+                  class="btn-secondary"
+                  id="cancelEditBtn"
+                  style="display: none"
+                >
+                  Скасувати
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Список усіх постів -->
+          <div class="admin-panel-card">
+            <h2
+              style="
+                font-family: 'Source Serif 4', serif;
+                margin-top: 0;
+                color: #004769;
+              "
+            >
+              Опубліковані пости (<span id="postsCount">0</span>)
+            </h2>
+            <div id="adminPostsList"></div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="../js/blog-data.js"></script>
+    <script>
+      const AUTH_KEY = 'petwealth_admin_logged_in';
+
+      const loginSection = document.getElementById('loginSection');
+      const adminDashboard = document.getElementById('adminDashboard');
+      const logoutBtn = document.getElementById('logoutBtn');
+      const loginForm = document.getElementById('loginForm');
+      const loginError = document.getElementById('loginError');
+
+      function checkAuth() {
+        if (sessionStorage.getItem(AUTH_KEY) === 'true') {
+          loginSection.style.display = 'none';
+          adminDashboard.style.display = 'block';
+          logoutBtn.style.display = 'inline-block';
+          renderAdminPosts();
+        } else {
+          loginSection.style.display = 'flex';
+          adminDashboard.style.display = 'none';
+          logoutBtn.style.display = 'none';
+        }
+      }
+
+      loginForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const user = document.getElementById('loginInput').value.trim();
+        const pass = document.getElementById('passInput').value.trim();
+
+        if (user === 'admin' && pass === 'admin') {
+          loginError.style.display = 'none';
+          sessionStorage.setItem(AUTH_KEY, 'true');
+          checkAuth();
+        } else {
+          loginError.style.display = 'block';
+        }
+      });
+
+      logoutBtn.addEventListener('click', () => {
+        sessionStorage.removeItem(AUTH_KEY);
+        checkAuth();
+      });
+
+      // Керування постами
+      const postForm = document.getElementById('postForm');
+      const editPostId = document.getElementById('editPostId');
+      const formTitle = document.getElementById('formTitle');
+      const saveBtn = document.getElementById('saveBtn');
+      const cancelEditBtn = document.getElementById('cancelEditBtn');
+
+      function renderAdminPosts() {
+        const posts = getPosts();
+        document.getElementById('postsCount').textContent = posts.length;
+        const list = document.getElementById('adminPostsList');
+
+        if (posts.length === 0) {
+          list.innerHTML =
+            '<p style="color:#4d4f5c;">Постів ще немає. Створіть перший ліворуч!</p>';
+          return;
+        }
+
+        list.innerHTML = posts
+          .map(
+            (post) => `
+          <div class="admin-post-item">
+            <div>
+              <span class="blog-card-tag" style="font-size:11px;">${post.category}</span>
+              <span style="font-size:12px; color:#4d4f5c; margin-left:8px;">${post.date}</span>
+              <h3 style="margin:6px 0 4px; font-size:17px; color:#20212a;">${post.title}</h3>
+              <p style="margin:0; font-size:13px; color:#4d4f5c;">Автор: ${post.author}</p>
+            </div>
+            <div class="admin-post-actions">
+              <button class="btn-secondary" onclick="editPost('${post.id}')">Редагувати</button>
+              <button class="btn-danger" onclick="deletePost('${post.id}')">Видалити</button>
+            </div>
+          </div>
+        `,
+          )
+          .join('');
+      }
+
+      postForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const posts = getPosts();
+        const id = editPostId.value;
+
+        const postData = {
+          id: id || String(Date.now()),
+          title: document.getElementById('postTitle').value.trim(),
+          category: document.getElementById('postCategory').value,
+          author: document.getElementById('postAuthor').value.trim(),
+          image:
+            document.getElementById('postImage').value.trim() ||
+            '../images/hero.jpg',
+          excerpt: document.getElementById('postExcerpt').value.trim(),
+          content: document.getElementById('postContent').value.trim(),
+          date: new Date().toISOString().split('T')[0],
+        };
+
+        if (id) {
+          const index = posts.findIndex((p) => p.id === id);
+          if (index !== -1) {
+            postData.date = posts[index].date;
+            posts[index] = postData;
+          }
+        } else {
+          posts.unshift(postData);
+        }
+
+        savePosts(posts);
+        resetForm();
+        renderAdminPosts();
+      });
+
+      window.editPost = function (id) {
+        const post = getPosts().find((p) => p.id === id);
+        if (!post) return;
+        editPostId.value = post.id;
+        document.getElementById('postTitle').value = post.title;
+        document.getElementById('postCategory').value = post.category;
+        document.getElementById('postAuthor').value = post.author;
+        document.getElementById('postImage').value = post.image;
+        document.getElementById('postExcerpt').value = post.excerpt;
+        document.getElementById('postContent').value = post.content;
+
+        formTitle.textContent = 'Редагувати пост';
+        saveBtn.textContent = 'Зберегти зміни';
+        cancelEditBtn.style.display = 'inline-block';
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      };
+
+      window.deletePost = function (id) {
+        if (!confirm('Видалити цю статтю?')) return;
+        const posts = getPosts().filter((p) => p.id !== id);
+        savePosts(posts);
+        renderAdminPosts();
+      };
+
+      function resetForm() {
+        postForm.reset();
+        editPostId.value = '';
+        formTitle.textContent = 'Новий пост';
+        saveBtn.textContent = 'Опублікувати';
+        cancelEditBtn.style.display = 'none';
+      }
+
+      cancelEditBtn.addEventListener('click', resetForm);
+      checkAuth();
+    </script>
+  </body>
+</html>

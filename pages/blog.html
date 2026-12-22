@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Onest:wght@100..900&family=Philosopher:ital,wght@0,400;0,700;1,400;1,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/link.css" />
+    <title>Блог — PetWealth</title>
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container navbar-wrap">
+        <div class="logo">
+          <a href="../index.html">
+            <img
+              src="../images/icons/logo.png"
+              alt="logo"
+              width="230"
+              class="logo-img"
+            />
+          </a>
+        </div>
+        <nav class="header-nav">
+          <a href="../index.html" class="header-nav-button">Головна</a>
+          <a href="./services.html" class="header-nav-button">Послуги</a>
+          <a href="./team.html" class="header-nav-button">Команда</a>
+          <a href="./price.html" class="header-nav-button">Прайс</a>
+          <a href="./about-us.html" class="header-nav-button">Про нас</a>
+          <a href="./blog.html" class="header-nav-button current-page">Блог</a>
+          <a href="./contacts.html" class="header-nav-button">Контакти</a>
+        </nav>
+        <div class="booking">
+          <a href="./admin.html">Адмінка</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="container blog-hero">
+        <div class="blog-upper-title">КОРИСНІ СТАТТІ ТА ПОРАДИ</div>
+        <h1 class="blog-title">Блог клініки <span>PetWealth</span></h1>
+        <p class="blog-subtitle">
+          Експертні статті від наших ветеринарів і грумерів про профілактику,
+          діагностику та щоденний догляд за улюбленцями.
+        </p>
+      </section>
+
+      <section class="container">
+        <div class="blog-controls">
+          <input
+            type="text"
+            id="blogSearch"
+            class="blog-search"
+            placeholder="Пошук статті за назвою..."
+          />
+          <div class="blog-categories" id="categoryFilters">
+            <button class="cat-btn active" data-cat="Усі">Усі</button>
+            <button class="cat-btn" data-cat="Профілактика">
+              Профілактика
+            </button>
+            <button class="cat-btn" data-cat="Діагностика">Діагностика</button>
+            <button class="cat-btn" data-cat="Догляд">Догляд</button>
+            <button class="cat-btn" data-cat="Новини">Новини</button>
+          </div>
+        </div>
+
+        <div class="blog-grid" id="blogGrid"></div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer container">
+        <div class="footer-line-1">
+          <div class="footer-titles-column">
+            <h2 class="footer-title">Pet Wealth</h2>
+            <p class="footer-sub-title">Ветеринарна клініка у Києві</p>
+          </div>
+          <nav class="footer-nav">
+            <a href="./services.html" class="footer-nav-button">Послуги</a>
+            <a href="./team.html" class="footer-nav-button">Команда</a>
+            <a href="./price.html" class="footer-nav-button">Прайс</a>
+            <a href="./about-us.html" class="footer-nav-button">Про нас</a>
+            <a href="./blog.html" class="footer-nav-button">Блог</a>
+            <a href="./contacts.html" class="footer-nav-button">Контакти</a>
+          </nav>
+        </div>
+        <div class="footer-sign-mail">
+          <p class="footer-sign">© Pet Wealth</p>
+          <a href="mailto:clinic@wealth.pet" class="footer-mail"
+            >clinic@wealth.pet</a
+          >
+        </div>
+      </div>
+    </footer>
+
+    <!-- Модалка читання статті -->
+    <div class="modal-overlay" id="postModal">
+      <div class="modal-content">
+        <button class="modal-close" id="closeModal" aria-label="Закрити">
+          ×
+        </button>
+        <img id="modalImg" class="modal-img" src="" alt="" />
+        <div class="modal-body">
+          <div class="blog-card-meta">
+            <span class="blog-card-tag" id="modalTag"></span>
+            <span id="modalDate"></span>
+          </div>
+          <h2 class="modal-title" id="modalTitle"></h2>
+          <p
+            style="color: #4d4f5c; font-weight: 600; margin-bottom: 20px"
+            id="modalAuthor"
+          ></p>
+          <div class="modal-text" id="modalText"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="../js/blog-data.js"></script>
+    <script>
+      let currentCategory = 'Усі';
+      let searchQuery = '';
+
+      const blogGrid = document.getElementById('blogGrid');
+      const searchInput = document.getElementById('blogSearch');
+      const categoryBtns = document.querySelectorAll('.cat-btn');
+      const modal = document.getElementById('postModal');
+
+      function renderBlog() {
+        const posts = getPosts().filter((post) => {
+          const matchCat =
+            currentCategory === 'Усі' || post.category === currentCategory;
+          const matchSearch =
+            post.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
+            post.excerpt.toLowerCase().includes(searchQuery.toLowerCase());
+          return matchCat && matchSearch;
+        });
+
+        if (posts.length === 0) {
+          blogGrid.innerHTML =
+            '<p style="color:#4d4f5c; grid-column:1/-1;">Статей за вашим запитом не знайдено.</p>';
+          return;
+        }
+
+        blogGrid.innerHTML = posts
+          .map(
+            (post) => `
+          <article class="blog-card">
+            <img src="${post.image || '../images/hero.jpg'}" alt="${post.title}" class="blog-card-img" onerror="this.src='../images/hero.jpg'" />
+            <div class="blog-card-body">
+              <div class="blog-card-meta">
+                <span class="blog-card-tag">${post.category}</span>
+                <span>${post.date}</span>
+              </div>
+              <h3 class="blog-card-title">${post.title}</h3>
+              <p class="blog-card-excerpt">${post.excerpt}</p>
+              <div class="blog-card-footer">
+                <span style="font-size:13px; color:#4d4f5c;">${post.author}</span>
+                <button class="blog-read-btn" onclick="openPost('${post.id}')">Читати далі →</button>
+              </div>
+            </div>
+          </article>
+        `,
+          )
+          .join('');
+      }
+
+      window.openPost = function (id) {
+        const post = getPosts().find((p) => p.id === id);
+        if (!post) return;
+        document.getElementById('modalImg').src =
+          post.image || '../images/hero.jpg';
+        document.getElementById('modalTag').textContent = post.category;
+        document.getElementById('modalDate').textContent = post.date;
+        document.getElementById('modalTitle').textContent = post.title;
+        document.getElementById('modalAuthor').textContent =
+          'Автор: ' + post.author;
+        document.getElementById('modalText').textContent = post.content;
+        modal.classList.add('is-open');
+      };
+
+      document
+        .getElementById('closeModal')
+        .addEventListener('click', () => modal.classList.remove('is-open'));
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) modal.classList.remove('is-open');
+      });
+
+      searchInput.addEventListener('input', (e) => {
+        searchQuery = e.target.value;
+        renderBlog();
+      });
+
+      categoryBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          categoryBtns.forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          currentCategory = btn.dataset.cat;
+          renderBlog();
+        });
+      });
+
+      renderBlog();
+    </script>
+  </body>
+</html>

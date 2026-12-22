@@ -344,39 +344,6 @@
   .services-titles {
     flex-direction: row;
   }
-
-  .grooming-line {
-    display: flex;
-    flex-direction: row;
-  }
-
-  .about-us {
-    flex-direction: row;
-  }
-
-  .about-us-titles {
-    margin-left: 72px;
-  }
-
-  .about-us-title {
-    width: 492px;
-  }
-
-  .about-us-sub-title {
-    width: 492px;
-  }
-
-  .grooming-card {
-    width: 607px;
-  }
-
-  .grooming-card-img {
-    width: 607px;
-  }
-
-  .grooming-card-sub-title {
-    width: 452px;
-  }
 }
 @media (min-width: 768px) {
 }
@@ -424,5 +391,38 @@
 
   .service {
     width: 402px;
+  }
+
+  .grooming-line {
+    display: flex;
+    flex-direction: row;
+  }
+
+  .about-us {
+    flex-direction: row;
+  }
+
+  .about-us-titles {
+    margin-left: 72px;
+  }
+
+  .about-us-title {
+    width: 492px;
+  }
+
+  .about-us-sub-title {
+    width: 492px;
+  }
+
+  .grooming-card {
+    width: 607px;
+  }
+
+  .grooming-card-img {
+    width: 607px;
+  }
+
+  .grooming-card-sub-title {
+    width: 452px;
   }
 }
