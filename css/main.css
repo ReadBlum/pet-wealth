@@ -52,6 +52,7 @@
 
 .hero-buttons {
   display: flex;
+  flex-direction: column;
   gap: 12px;
 }
 
@@ -74,7 +75,16 @@
   padding: 16px 23px;
   gap: 10px;
   border-radius: 100px;
-  width: 181px;
+  width: 258px;
+  text-align: center;
+}
+
+.hero-img {
+  display: none;
+}
+
+#fast-contacts {
+  padding-top: 30px;
 }
 
 .fast-contacts {
@@ -85,6 +95,7 @@
   align-items: center;
   justify-content: space-between;
   gap: 32px;
+  display: none;
 }
 
 .fast-contacts-column-1 {
@@ -116,7 +127,104 @@
   font-weight: 700;
 }
 
+.services-titles {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.footer-line-1 {
+  padding-bottom: 24px;
+}
+
+.services-titles-column {
+  flex-direction: column;
+}
+
+.services-upper-title {
+  color: #4d4f5c;
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 13%;
+  margin-bottom: 10px;
+}
+
+.services-title {
+  color: #20212a;
+  font-size: 56px;
+  letter-spacing: -2.8%;
+  font-family: 'Source Serif 4', serif;
+  font-weight: 500;
+  margin-top: 10px;
+}
+
+.services-sub-title {
+  color: #4d4f5c;
+  font-size: 17px;
+  width: 356px;
+}
+
+.services-line {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+}
+
+.services-line-2 {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 12px;
+  align-items: center;
+}
+
+.service {
+  display: flex;
+  flex-direction: column;
+  padding: 22px 23px;
+  border: #c9ccd5 solid 1px;
+  background-color: #ffffff;
+  width: 340px;
+  height: 175px;
+  border-radius: 15px;
+}
+
+.service-img {
+  width: 39px;
+  height: 39px;
+  background-color: #dfe1ea;
+  padding: 8px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.service-img img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
 @media (min-width: 640px) {
+  .hero-service-button {
+    width: 181px;
+  }
+
+  .hero-buttons {
+    flex-direction: row;
+  }
+
+  .fast-contacts {
+    display: flex;
+  }
+
+  .services-titles {
+    flex-direction: row;
+  }
 }
 @media (min-width: 768px) {
 }
@@ -148,5 +256,21 @@
 
   .hero-sub-title {
     width: 438px;
+  }
+
+  .hero-img {
+    display: block;
+  }
+
+  .services-line {
+    flex-direction: row;
+  }
+
+  .services-line-2 {
+    flex-direction: row;
+  }
+
+  .service {
+    width: 402px;
   }
 }
