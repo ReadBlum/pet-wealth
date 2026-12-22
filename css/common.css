@@ -21,7 +21,7 @@ a {
 }
 
 section {
-  padding-top: 10px;
+  padding-bottom: 20px;
 }
 
 /* header */
@@ -269,7 +269,7 @@ footer {
   }
 
   section {
-    padding-top: 50px;
+    padding-bottom: 50px;
   }
 
   .navbar {
@@ -295,7 +295,7 @@ footer {
   }
 
   section {
-    padding-top: 75px;
+    padding-bottom: 75px;
   }
 
   .header-nav {

@@ -83,6 +83,11 @@
   display: none;
 }
 
+.hero-img-2 {
+  display: flex;
+  align-items: center;
+}
+
 #fast-contacts {
   padding-top: 30px;
 }
@@ -156,11 +161,14 @@
   font-family: 'Source Serif 4', serif;
   font-weight: 500;
   margin-top: 10px;
+  margin-bottom: 10px;
 }
 
 .services-sub-title {
   color: #4d4f5c;
   font-size: 17px;
+  margin-top: 10px;
+  margin-bottom: 50px;
   width: 356px;
 }
 
@@ -216,6 +224,10 @@
 
   .hero-buttons {
     flex-direction: row;
+  }
+
+  .hero-img-2 {
+    display: none;
   }
 
   .fast-contacts {
