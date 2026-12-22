@@ -217,6 +217,113 @@
   object-fit: contain;
 }
 
+.about-us-wrap {
+  background-color: #004769;
+}
+
+.about-us {
+  padding-top: 64px;
+  padding-bottom: 64px;
+  display: flex;
+  flex-direction: column;
+}
+
+.about-us-titles {
+  color: #fff;
+  margin-top: 50px;
+}
+
+.about-us-upper-title {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.about-us-title {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  font-family: 'Philosopher', sans-serif;
+  font-weight: 400;
+  font-size: 53px;
+  width: 360px;
+}
+
+.about-us-checks {
+  margin-top: 20px;
+}
+
+.about-us-sub-title {
+  width: 360px;
+  color: #ecf9ff;
+}
+
+.grooming-upper-title {
+  font-weight: 700;
+  color: #4d4f5c;
+  margin-bottom: 20px;
+}
+
+.grooming-title {
+  font-family: 'Philosopher', sans-serif;
+  margin-top: 20px;
+  font-size: 56px;
+  font-weight: 400;
+}
+
+.grooming-line {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+}
+
+.grooming-card {
+  border: #d0d6dc solid 1px;
+  border-radius: 18px;
+  width: 340px;
+  height: 355px;
+  position: relative;
+}
+
+.grooming-card-img {
+  border-top-right-radius: 18px;
+  border-top-left-radius: 18px;
+  width: 340px;
+}
+
+.grooming-card-titles {
+  margin-left: 24px;
+  margin-top: 22px;
+}
+
+.grooming-card-title {
+  font-weight: 500;
+  font-size: 34px;
+  font-family: 'Source Serif 4', serif;
+  margin: 0px;
+}
+
+.grooming-card-sub-title {
+  font-weight: 500;
+  font-size: 15px;
+  color: #4d4f5c;
+  width: 320px;
+}
+
+.grooming-card-arrow {
+  padding: 11px;
+  background-color: #d2d9f1;
+  border-radius: 40px;
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+}
+
 @media (min-width: 640px) {
   .hero-service-button {
     width: 181px;
@@ -236,6 +343,39 @@
 
   .services-titles {
     flex-direction: row;
+  }
+
+  .grooming-line {
+    display: flex;
+    flex-direction: row;
+  }
+
+  .about-us {
+    flex-direction: row;
+  }
+
+  .about-us-titles {
+    margin-left: 72px;
+  }
+
+  .about-us-title {
+    width: 492px;
+  }
+
+  .about-us-sub-title {
+    width: 492px;
+  }
+
+  .grooming-card {
+    width: 607px;
+  }
+
+  .grooming-card-img {
+    width: 607px;
+  }
+
+  .grooming-card-sub-title {
+    width: 452px;
   }
 }
 @media (min-width: 768px) {
