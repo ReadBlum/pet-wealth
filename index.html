@@ -7,225 +7,139 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
     />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Onest:wght@100..900&family=Philosopher:ital,wght@0,400;0,700;1,400;1,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap"
+      rel="stylesheet"
+    />
+
     <link rel="stylesheet" href="./css/link.css" />
     <title>PetWealth</title>
   </head>
   <body>
     <script src="./js/script.js" defer></script>
     <header class="navbar">
-      <div class="logo container">
-        <a href="index.html"
-          ><img src="./images/logo.png" alt="logo" width="100" class="logo-img"
-        /></a>
-        <a href="index.html" class="logo-title">PetWealth</a>
+      <div class="container navbar-wrap">
+        <div class="logo">
+          <a href="index.html"
+            ><img
+              src="./images/icons/logo.png"
+              alt="logo"
+              width="230"
+              class="logo-img"
+          /></a>
+        </div>
+        <nav class="header-nav">
+          <a href="./index.html" class="header-nav-button current-page"
+            >Головна</a
+          >
+          <a href="./pages/services.html" class="header-nav-button">Послуги</a>
+          <a href="./pages/team.html" class="header-nav-button">Команда</a>
+          <a href="./pages/price.html" class="header-nav-button">Прайс</a>
+          <a href="./pages/about-us.html" class="header-nav-button">Про нас</a>
+          <a href="./pages/contacts.html" class="header-nav-button">Контакти</a>
+          <a href="./pages/contacts.html" class="header-nav-button">Контакти</a>
+        </nav>
+
+        <div class="booking">
+          <a href="#booking">Записатись</a>
+          <img
+            src="./images/icons/paper-plane.png"
+            alt="paper plane"
+            width="18px"
+          />
+        </div>
+
+        <button class="header-burger-menu-button" type="button">
+          <img src="./images/icons/burger.png" alt="burger0" width="50" />
+        </button>
       </div>
-      <nav class="header-nav">
-        <a href="./index.html" class="header-nav-button current-page"
-          >Головна</a
-        >
-        <a href="./pages/services.html" class="header-nav-button">Послуги</a>
-        <a href="./pages/team.html" class="header-nav-button">Команда</a>
-        <a href="./pages/price.html" class="header-nav-button">Прайс</a>
-        <a href="./pages/about-us.html" class="header-nav-button">Про нас</a>
-        <a href="./pages/contacts.html" class="header-nav-button">Контакти</a>
-      </nav>
-      <address class="header-address">
-        <a href="tel:390914818902">+38 (091) 48-18-902</a>
-      </address>
-
-      <a href="#booking" class="booking container">Записатись</a>
-
-      <button class="header-burger-menu-button container" type="button">
-        <img src="./images/burger0.png" alt="burger0" width="50" />
-      </button>
     </header>
     <main>
       <section id="hero">
-        <div class="hero-wrap">
-          <div class="hero container">
-            <h1 class="hero-title">Ветклініка для вашого улюбленця</h1>
-            <a href="./pages/services.html" class="hero-button">Наші послуги</a>
-          </div>
-        </div>
-      </section>
-      <section id="features">
-        <p class="features-upper-title container">Чому обирають нас</p>
-        <h2 class="features-title container">
-          Турбота про вашого улюбленця 24/7
-        </h2>
-        <p class="features-sub-title container">
-          Найкраща діагностика, екстрена допомога та спеціалізована стоматологія
-        </p>
-        <div class="features container">
-          <div class="feature-1">
-            <p class="feature-title">Хірургія та Діагностика вищого рівня</p>
-            <p class="feature-sub-title">
-              Eндоскопічна хірургія, діагностика на найбільш сучасному
-              обладнанні
+        <div class="hero container">
+          <div class="hero-hero">
+            <div class="hero-upper-title-div">
+              <img
+                src="./images/icons/cross.png"
+                alt="cross"
+                width="10"
+                height="10"
+              />
+              <p class="hero-upper-title">ВЕТЕРИНАРНА КЛІНІКА У КИЄВІ</p>
+            </div>
+            <h1 class="hero-title">
+              Турбота, якій <span class="hero-title-span"> довіряють</span>
+            </h1>
+            <p class="hero-sub-title">
+              Від першого огляду до відновлення: допомагаємо вашому улюбленцю, а
+              вам пояснюємо кожен крок.
             </p>
-          </div>
 
-          <div class="feature-2">
-            <p class="feature-title-2">24/7</p>
-            <div class="feature-2-div">
-              <p class="feature-sub-title-2">Працюємо цілодобово!</p>
-              <p class="feature-sub-sub-title-2">
-                Готові надати невідкладну допомогу
-              </p>
+            <div class="hero-buttons">
+              <div class="hero-booking-button">
+                <a href="#">Записатися на прийом</a>
+                <img src="./images/icons/paper-plane.png" alt="paper plane" />
+              </div>
+
+              <div class="hero-service-button">
+                <a href="#">Наші послуги</a>
+                <img
+                  src="./images/icons/arrow.png"
+                  alt="arrow"
+                  width="10px"
+                  height="8px"
+                />
+              </div>
             </div>
           </div>
-
-          <div class="feature-3">
-            <p class="feature-title-3">
-              Комплексні стоматологічні послуги для тварин
-            </p>
-          </div>
+          <img src="./images/hero.jpg" alt="" />
         </div>
       </section>
-      <section id="services">
-        <div class="services container">
-          <p class="services-upper-title">Наші послуги</p>
-          <h2 class="services-title">З турботою до кожного, щоразу</h2>
-          <div class="services-line">
-            <div class="service">
-              <img
-                src="./images/diagnostic.jpg"
-                alt="diagnostic"
-                class="service-img"
-                height="306"
-                width="390"
-              />
-              <p class="service-title">Діагностика тварин</p>
-              <p class="service-sub-title">
-                Ультразвукове дослідження (УЗД). Обстеження органів черевної
-                порожнини, серця (Ехо-КГ), сечостатевої системи, грудної клітки.
-              </p>
-            </div>
 
-            <div class="service">
-              <img
-                src="./images/tooth.jpg"
-                alt="diagnostic"
-                class="service-img"
-                height="306"
-                width="390"
-              />
-              <p class="service-title">Стоматологія для тварин</p>
-              <p class="service-sub-title">
-                Комплексна стоматологічна перевірка під наркозом (за потреби).
-              </p>
-            </div>
-
-            <div class="service">
-              <img
-                src="./images/surgery.jpg"
-                alt="diagnostic"
-                class="service-img"
-                height="306"
-                width="390"
-              />
-              <p class="service-title">Ветеринарна хірургія</p>
-              <p class="service-sub-title">
-                Планові операції (стерилізація/кастрація, у тому числі
-                лапароскопічні) та ін.
+      <section id="fast-contacts">
+        <div class="fast-contacts container">
+          <div class="fast-contacts-column-1">
+            <img
+              src="./images/icons/geo.png"
+              alt="geo"
+              width="23"
+              height="23"
+            />
+            <div class="fast-contacts-sub-column-1">
+              <p class="fast-contacts-upper-title">Відвідайте нас</p>
+              <p class="fast-contacts-title">
+                Київ, проспект Вознесенський 2/1
               </p>
             </div>
           </div>
-        </div>
-      </section>
-      <section id="booking">
-        <div class="booking-wrap container">
-          <form class="booking-element">
-            <p class="booking-upper-title">Запис на прийом</p>
-            <p class="booking-title">Запишіться до нас вже сьогодні</p>
 
-            <div class="booking-column-1">
-              <select id="therapy" name="therapy" class="therapy-select">
-                <option
-                  value=""
-                  disabled
-                  selected
-                  class="booking-select-option"
-                >
-                  Терапія
-                </option>
-                <option value="dia" class="booking-select-option">
-                  Діагностика
-                </option>
-                <option value="sto" class="booking-select-option">
-                  Стоматологія
-                </option>
-                <option value="derma" class="booking-select-option">
-                  Дерматологія
-                </option>
-                <option value="sur" class="booking-select-option">
-                  Хірургія
-                </option>
-                <option value="ana" class="booking-select-option">
-                  Анестезіологія
-                </option>
-                <option value="prof" class="booking-select-option">
-                  Профілактика та регулярне ведення
-                </option>
-              </select>
-
-              <input
-                type="text"
-                placeholder="Ваше ім'я"
-                name="name"
-                class="booking-select-option"
-              />
-              <input
-                type="tel"
-                placeholder="+38 (ХХХ) ХХХ ХХХХ"
-                class="booking-select-option"
-                name="tel"
-              />
+          <div class="fast-contacts-column-1">
+            <img
+              src="./images/icons/call.png"
+              alt="call"
+              width="23"
+              height="23"
+            />
+            <div class="fast-contacts-sub-column-1">
+              <p class="fast-contacts-upper-title">Запис і консультації</p>
+              <p class="fast-contacts-title">+38 (096) 103-45-67</p>
             </div>
+          </div>
 
-            <div class="booking-column-2">
-              <select id="animal" name="animal" class="animal-select">
-                <option value="dog" selected class="booking-select-option">
-                  Собака
-                </option>
-                <option value="cat" class="booking-select-option">Кіт</option>
-                <option value="rod" class="booking-select-option">
-                  Гризун
-                </option>
-                <option value="rept" class="booking-select-option">
-                  Рептилія
-                </option>
-                <option value="bird" class="booking-select-option">Птах</option>
-              </select>
-              <input
-                type="text"
-                placeholder="Ім'я тварини"
-                name="pet_name"
-                class="booking-select-option"
-              />
-              <input
-                type="text"
-                placeholder="Вік тварини"
-                class="booking-select-option"
-                name="age"
-              />
-              <textarea
-                name="more-info"
-                id="more-info"
-                placeholder="Додаткова інформація про стан тварини"
-                class="booking-select-option"
-              ></textarea>
-              <input
-                type="text"
-                placeholder="Промо"
-                name="promo"
-                class="booking-select-option"
-              />
+          <div class="fast-contacts-column-1">
+            <img
+              src="./images/icons/cross2.png"
+              alt="cross"
+              width="17"
+              height="17"
+            />
+            <div class="fast-contacts-sub-column-1">
+              <p class="fast-contacts-upper-title">Термінова допомога</p>
+              <p class="fast-contacts-title">Зателефонуйте перед візитом</p>
             </div>
-            <button type="submit" class="booking-button">
-              Відправити звернення
-            </button>
-          </form>
+          </div>
         </div>
       </section>
     </main>
@@ -256,7 +170,7 @@
         </nav>
 
         <button class="burger-menu-close-button" type="button">
-          <img src="./images/close.png" alt="close" width="30" height="30" />
+          <img src="./images/icons/close.png" alt="close" width="50" />
         </button>
       </div>
     </div>

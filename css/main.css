@@ -1,349 +1,152 @@
-.hero-wrap {
-  background-image: url('../images/pet-wealth-general-hero.png');
-  background-position: center;
-  background-size: cover;
-  background-repeat: no-repeat;
-  max-width: 100%;
-  width: 100%;
-  height: 100%;
-  padding-top: 150px;
-  padding-bottom: 150px;
-  border-radius: 15px;
+.hero {
+  display: flex;
+  gap: 32px;
+}
+
+.hero-upper-title-div {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  padding: 7px 12px;
+  border-radius: 50px;
+  background-color: #dfe1ea;
+  width: 245px;
+  height: 29px;
+  margin-top: 50px;
+}
+
+.hero-hero {
+  flex-direction: column;
+  width: 528px;
+}
+
+.hero-upper-title {
+  font-weight: 700;
+  font-size: 11px;
+  line-height: 15px;
+  color: #004769;
 }
 
 .hero-title {
-  color: #fff;
-  text-align: center;
-}
-
-.hero-button {
-  background-color: #2f9c49;
-  padding: 5px 20px;
-  color: #fff;
-  border-radius: 15px;
-  font-size: 20px;
-
-  display: block;
-  margin: 0 auto;
-  width: fit-content;
-}
-
-.features-upper-title {
-  margin-bottom: 4px;
-  color: #23384d;
-  font-size: 14px;
-}
-
-.features-sub-title {
-  margin-top: 10px;
-  color: #23384d;
-  font-size: 14px;
-}
-
-.features-title {
-  margin-top: 4px;
-  margin-bottom: 10px;
-  color: #23384d;
-  width: 80%;
-  font-size: 55px;
-}
-
-.features {
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-}
-
-.feature-1 {
-  background-image: url('../images/features1.png');
-  background-size: cover;
-  border-radius: 15px;
-  padding-top: 20px;
-  padding-bottom: 50px;
-}
-
-.feature-title {
-  margin-left: 10px;
-  color: #304b66;
-  font-weight: 600;
-  max-width: 200px;
-}
-
-.feature-sub-title {
-  margin-left: 10px;
-  max-width: 200px;
-}
-
-.feature-2 {
-  font-weight: 600;
-  background-color: #43a82f;
-  border-radius: 15px;
-  padding-top: 20px;
-  padding-bottom: 50px;
-  display: flex;
-}
-
-.feature-title-2 {
-  font-size: 100px;
-  color: #fff;
-  margin-top: auto;
-  margin-bottom: 0px;
-}
-
-.feature-sub-title-2 {
-  color: #fff;
-  margin-top: 55px;
-  margin-bottom: 4px;
-}
-
-.feature-sub-sub-title-2 {
-  color: #fff;
-  margin-top: 0px;
-  margin-bottom: 20px;
+  font-family: 'Source Serif 4', serif;
   font-weight: 400;
+  font-size: 76px;
+  line-height: 77px;
+  letter-spacing: -2.8%;
+  max-width: 100vh;
+  margin-top: 10px;
 }
 
-.feature-2-div {
-  flex-direction: column;
+.hero-title-span {
+  color: #004769;
+  font-style: italic;
 }
 
-.feature-3 {
-  background-image: url('../images/features2.png');
-  background-size: cover;
-  border-radius: 15px;
-  padding-top: 20px;
-  padding-bottom: 210px;
-  position: relative;
+.hero-sub-title {
+  color: #4d4f5c;
+  font-size: 18px;
+  line-height: 29px;
+  letter-spacing: 0%;
+  max-width: 100vh;
 }
 
-.feature-title-3 {
-  margin-left: 10px;
-  color: #304b66;
-  font-weight: 600;
-  max-width: 250px;
-  position: absolute;
-  bottom: 10px;
-  right: 5px;
-  text-align: end;
+.hero-buttons {
+  display: flex;
+  gap: 12px;
 }
 
-.services-line {
+.hero-booking-button {
+  background-color: #004769;
+  display: flex;
+  color: #fff;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 23px;
+  gap: 10px;
+  border-radius: 100px;
+  width: 258px;
+}
+
+.hero-service-button {
+  border: 1px solid #c9ccd5;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 23px;
+  gap: 10px;
+  border-radius: 100px;
+  width: 181px;
+}
+
+.fast-contacts {
+  background-color: #dfe1ea;
+  padding: 24px 28px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.fast-contacts-column-1 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.fast-contacts-sub-column-1 {
   display: flex;
   flex-direction: column;
-  gap: 40px;
+  gap: 4px;
 }
 
-.services-upper-title {
-  margin-bottom: 4px;
+.fast-contacts-sub-column-1 p {
+  margin: 0;
+}
+
+.fast-contacts-upper-title {
+  font-weight: 700;
+  color: #4d4f5c;
+  font-size: 10px;
+  line-height: 13px;
   text-transform: uppercase;
-  color: #23384d;
-  font-size: 14px;
 }
 
-.services-title {
-  margin-top: 4px;
-  color: #23384d;
-  font-size: 55px;
-}
-
-.service {
-  height: 480px;
-  border: 1px solid rgba(0, 24, 55, 0.15);
-  width: 391px;
-  border-radius: 15px;
-  border-top-left-radius: 30px;
-  border-top-right-radius: 30px;
-}
-
-.service-img {
-  object-fit: cover;
-  border-top-left-radius: 30px;
-  border-top-right-radius: 30px;
-}
-
-.service-title {
-  padding-left: 35px;
-  font-weight: 600;
-  text-transform: uppercase;
-  color: #23384d;
-}
-
-.service-sub-title {
-  padding-left: 35px;
-}
-
-.booking-wrap {
-  background-image: url('../images/booking-bg-image.png');
-  background-repeat: no-repeat;
-  background-size: cover;
-  border-radius: 15px;
-  padding: 20px 10px;
-}
-
-.booking-element {
-  background-color: #304b66;
-  border-radius: 30px;
-  padding: 40px;
-}
-
-.booking-upper-title {
-  text-transform: uppercase;
-  font-size: 8px;
-  color: #fff;
-  margin: 0px;
-  font-weight: 600;
-}
-
-.booking-title {
-  text-transform: uppercase;
-  color: #fff;
-  margin-top: 4px;
-  font-weight: 600;
-}
-
-.therapy-select {
-  background-color: #304b66;
-  padding: 10px 1px;
-  border: #fff solid 1px;
-  border-radius: 15px;
-  color: #fff;
-  padding-left: 10px;
-  width: 100%;
-}
-
-.animal-select {
-  background-color: #304b66;
-  padding: 10px 1px;
-  border: #fff solid 1px;
-  border-radius: 15px;
-  color: #fff;
-  padding-left: 10px;
-  width: 100%;
-  margin-top: 15px;
-}
-
-.booking-select-option {
-  background-color: #304b66;
-  padding: 10px 1px;
-  border: #fff solid 1px;
-  border-radius: 15px;
-  color: #fff;
-  padding-left: 10px;
-  width: 100%;
-  margin-top: 15px;
-  resize: none;
-}
-
-.booking-button {
-  padding: 10px 20px;
-  background-color: #23384d;
-  color: #fff;
-  font-weight: 600;
-  display: flex;
-  margin-left: auto;
-  margin-right: auto;
-  margin-top: 30px;
-  border: none;
-  border-radius: 15px;
-  transition: transform 100ms ease-in-out;
-}
-
-.booking-button:hover,
-.booking-button:focus {
-  transform: scale(1.1);
+.fast-contacts-title {
+  color: #20212a;
+  font-weight: 700;
 }
 
 @media (min-width: 640px) {
 }
 @media (min-width: 768px) {
-  .booking-wrap {
-    padding: 40px 20px;
-  }
-
-  .booking-element {
-    padding: 20px;
-    width: 400px;
-    margin-left: auto;
-    margin-right: auto;
-  }
-
-  .service {
-    margin-left: auto;
-    margin-right: auto;
-  }
 }
 @media (min-width: 1024px) {
-  .hero-wrap {
-    background-image: url('../images/pet-wealth-general-hero.png');
-    background-position: center;
-    background-size: cover;
-    background-repeat: no-repeat;
-    width: 100%;
-    height: 100%;
-    padding-top: 150px;
-    padding-bottom: 150px;
-    border-radius: 15px;
+  .hero-booking-button {
+    background-color: #004769;
+    color: #fff;
+    align-items: center;
+    justify-content: center;
+    padding: 16px 23px;
+    gap: 10px;
+    border-radius: 100px;
+    width: 258px;
+  }
+
+  .hero-service-button {
+    border: 1px solid #c9ccd5;
+    align-items: center;
+    justify-content: center;
+    padding: 16px 23px;
+    gap: 10px;
+    border-radius: 100px;
+    width: 181px;
   }
 
   .hero-title {
-    font-size: 100px;
+    width: 418px;
   }
 
-  .hero-button {
-    font-size: 32px;
-  }
-
-  .features {
-    display: flex;
-    gap: 20px;
-  }
-
-  .feature-1 {
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    max-width: 100%;
-    width: 700px;
-  }
-
-  .feature-sub-title {
-    max-width: 350px;
-  }
-
-  .feature-2 {
-    background-size: cover;
-    background-repeat: no-repeat;
-    width: 900px;
-  }
-
-  .feature-3 {
-    background-size: cover;
-    background-repeat: no-repeat;
-    max-width: 100%;
-    background-position: center;
-    width: 1100px;
-  }
-
-  .booking-wrap {
-    padding: 80px 40px;
-  }
-
-  .booking-element {
-    padding: 40px;
-    width: 400px;
-    margin-left: 1px;
-    margin-right: 1px;
-  }
-
-  .services-line {
-    flex-direction: row;
-  }
-
-  .service {
-    width: 438px;
-  }
-
-  .service-img {
+  .hero-sub-title {
     width: 438px;
   }
 }
